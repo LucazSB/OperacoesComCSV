@@ -1,0 +1,14 @@
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComCSV\bin\Debug\net10.0\OperacoesComCSV.exe
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComCSV\bin\Debug\net10.0\OperacoesComCSV.deps.json
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComCSV\bin\Debug\net10.0\OperacoesComCSV.runtimeconfig.json
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComCSV\bin\Debug\net10.0\OperacoesComCSV.dll
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComCSV\bin\Debug\net10.0\OperacoesComCSV.pdb
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComCSV\obj\Debug\net10.0\OperacoesComCSV.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComCSV\obj\Debug\net10.0\OperacoesComCSV.AssemblyInfoInputs.cache
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComCSV\obj\Debug\net10.0\OperacoesComCSV.AssemblyInfo.cs
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComCSV\obj\Debug\net10.0\OperacoesComCSV.csproj.CoreCompileInputs.cache
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComCSV\obj\Debug\net10.0\OperacoesComCSV.dll
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComCSV\obj\Debug\net10.0\refint\OperacoesComCSV.dll
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComCSV\obj\Debug\net10.0\OperacoesComCSV.pdb
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComCSV\obj\Debug\net10.0\OperacoesComCSV.genruntimeconfig.cache
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComCSV\obj\Debug\net10.0\ref\OperacoesComCSV.dll
